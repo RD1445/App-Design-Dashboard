@@ -1,0 +1,60 @@
+name: akvo_main
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # Splash screen package
+  flutter_native_splash: ^2.4.0
+
+  # App icon package
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+# =========================
+# SPLASH SCREEN
+# =========================
+flutter_native_splash:
+  color: "#000000"
+
+  # Splash logo
+  image: assets/images/logo.png
+
+  android: true
+  ios: true
+
+  android_12:
+    color: "#000000"
+    image: assets/images/logo.png
+
+# =========================
+# APP ICON / PHONE LOGO
+# =========================
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  # Your app logo image
+  image_path: "assets/images/logo.png"
+
+  # Optional adaptive icon settings
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/logo.png"
