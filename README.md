@@ -205,22 +205,6 @@ Supported automation workflows include:
 
 ---
 
-# 📸 Screenshots
-
-### Main Dashboard
-<img src="assets/dashboard.png" width="850">
-
-### Analytics
-<img src="assets/analytics.png" width="850">
-
-### Remote Control
-<img src="assets/remote_control.png" width="850">
-
-### Device Management
-<img src="assets/device_management.png" width="850">
-
----
-
 # 🎯 Project Objectives
 
 - Centralized IoT device management
