@@ -1,10 +1,6 @@
 # 📱 AKVO IoT Device Management Platform
 
-<p align="center">
-  <img src="assets/banner.png" width="900">
-</p>
-
-<p align="center">
+<p align="left">
   <strong>A modern IoT monitoring and device management platform designed for Atmospheric Water Generators (AWGs), enabling real-time telemetry, analytics, remote control, automation, and fleet-wide monitoring.</strong>
 </p>
 
